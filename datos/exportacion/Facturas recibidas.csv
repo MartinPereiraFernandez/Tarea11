@@ -1,0 +1,6 @@
+"Número","Nombre de la empresa a mostrar en la factura","Fecha de factura","Fecha de vencimiento","Referencia","Importe base con signo en la moneda","Total con signo en moneda","Estado en pago"
+"FACTU/2026/11/0001","Infodistribución Galicia S.A.","2026-11-23","2026-10-31","ID-78105","-1920.0","-2323.2","Pagado"
+"FACTU/2026/10/0003","Telecomunicaciones Vigo S.L.","2026-10-05","2026-10-05","TV-26-10-0093","-89.0","-107.69","Pagado"
+"FACTU/2026/10/0002","Licencias Atlántico S.L.","2026-10-03","2026-10-03","LA/2026/0458","-1468.0","-1776.28","Pagado"
+"FACTU/2026/10/0005","Inmobiliaria Bouzas S.L.","2026-10-01","2026-10-01","AL-2026-10","-1100.0","-1122.0","Pagado"
+"FACTU/2026/10/0001","Infodistribución Galicia S.A.","2026-10-01","2026-12-01","ID-77812","-5635.0","-6818.35","Pagado"

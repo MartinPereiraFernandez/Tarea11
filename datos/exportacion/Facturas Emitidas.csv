@@ -1,0 +1,7 @@
+"Número","Nombre de la empresa a mostrar en la factura","Fecha de factura","Fecha de vencimiento","Importe base con signo en la moneda","Total con signo en moneda","Estado en pago"
+"F2026-0106","Clínica Dental Miramar S.L.","2026-10-28","2026-10-28","1228.0","1477.38","Registrado"
+"F2026-0105","Hotel Ría de Arousa S.A.","2026-10-21","2026-10-21","480.0","580.8","Registrado"
+"F2026-0104","Tecnologias do Minho Lda.","2026-10-15","2026-10-15","2650.5","2650.5","Registrado"
+"F2026-0103","Ferretería O Castro","2026-10-09","2026-10-09","249.0","314.24","Registrado"
+"F2026-0102","Academia Castelao S.Coop.","2026-10-06","2026-10-06","1520.8","1840.17","Registrado"
+"F2026-0101","Distribuciones Atlántico S.L.","2026-10-02","2026-10-02","3011.7","3644.16","Registrado"

@@ -19,7 +19,7 @@ Ajustes de facturación:
 ![img_8.png](img_8.png)
 
 Importar contactos y productos:
-S
+
 
 ## Ejercicio 1: Dependecias:
 
@@ -40,48 +40,67 @@ Las dependencias de facturación son:
 
 ## Ejercicio 3: Importación:
 
-Clientes:  
-![img_15.png](img_15.png)  
-![img_16.png](img_16.png)  
-![img_17.png](img_17.png)  
+Etiquetas:  
+![img_30.png](img_30.png)
 
-Provedores:  
-![img_18.png](img_18.png)
+Clientes y proveedores:
+Antes lo tenía por separado pero le he pedido a la IA que me generase los csv para importar (está en el uso de declaración de IA) y me lo generó junto.
+![img_32.png](img_32.png)
 
 Personas de contacto:  
 ![img_19.png](img_19.png)
 
 Productos: 
 ![img_21.png](img_21.png)
+Productos con la categorí mal asignada, ahora están todas las catergorias y cada producto tiene su propia categoría:  
 
-## Ejercicio 4: Numeración:
-![img_22.png](img_22.png)
+
+## Ejercicio 4: Numeración:  
+La factura 7 y 8 son de la tarea 13, por lo que no se tienen en cuenta, sin los impuestos aplicados el total sería de 9.140,00 € y con ellos el total es de 10.507,25 €.
+![img_28.png](img_28.png)
 
 ## Ejercicio 5 Facturas:   
+
+- Factura emitida en PDF:  
+![img_33.png](img_33.png)
+
+- Factura de Recargo de equivalencia:  
+![img_34.png](img_34.png)
+
+- Factura intracomunitaria:  
+![img_35.png](img_35.png)
+
+- Listado de facturas recibidas:  
+![img_36.png](img_36.png)
+
+- Factura recibida con retención IRPF:  
+![img_37.png](img_37.png)
 
 ![img_24.png](img_24.png)
  
 ## Ejercicio 6: Exportación y verificación:  
 
-Clientes: Filas en la hoja (8) - Registros en Odoo (5) - Diferencia y causa.
+Categorías de producto: Filas importadas (6) / Filas exportadas (6) - Sin diferencia.
 
-Proveedores: Filas en la hoja (5) - Registros en Odoo (5) - Diferencia y causa: Sin diferencia.
+Productos: Filas importadas (14) / Filas exportadas (14) - Sin diferencia.
 
-Personas de contacto: Filas en la hoja (12) - Registros en Odoo (15) - Diferencia y causa: Ya había creados personas dentro de la BD, por lo que habrá mas de las importadas.
+Contactos empresas y autonomos: Filas importadas (13) / Filas exportadas (13) - Sin diferencia.
 
-Productos: Filas en la hoja (14) - Registros en Odoo (8) - Diferencia y causa: Hay packs compuestos por productos, por lo que se generan mas lineas dentro del xlsx.
+Personas de contacto: Filas importadas (12) / Filas exportadas (12) - Sin diferencia.
 
-Facturas emitidas: Filas en la hoja (13) - Registros en Odoo (6) - Diferencia y causa: Se separa por productos y varios productos pertenecen a diferentes facturas, por lo que se generan menos facturas.
+Facturas emitidas: Filas importadas (6) / Filas exportadas (6) - Sin diferencia.
 
-Facturas recibidas: Filas en la hoja (8) - Registros en Odoo (5) - Diferencia y causa: Se separa por productos y varios productos pertenecen a diferentes facturas, por lo que se generan menos facturas.
+Facturas recibidas: Filas importadas (6) / Filas exportadas (6) - Sin diferencia.
+
+Cliente: Filas importadas (6) / Filas exportadas (6) - Sin diferencia.
 
 ## Ejercicio 7: Modulo adicional: 
 ![img_26.png](img_26.png)
 He instalado proyectos ya que con ello podemos asignarselo a una empresa y meter una cantidad de tareas. Para este caso he creado 3 columnas, una de pendiente, otra de en curso y otra de hecho. A estas columnas le asigne tareas a cada una.
 
 
-
-Declaración de uso de IA:
+ 
+### Declaración de uso de IA:
 ![img_9.png](img_9.png)  
 En este caso he usado la IA (Claude) ya que al crear el banco tenia como compañía la ES Company, por lo que le he preguntado como cambiarlo.  
 ![img_10.png](img_10.png)    
@@ -96,4 +115,7 @@ En este caso use Claude ya que no sabia porque me cobraban mas a precio unitario
 Uso de Claude ya que no se me ocurria nada que hacer en la tarea 7:  
 ![img_25.png](img_25.png)
 
+En la corrección le he pedido a Claude como puedo implementar las etiquetas y los contactos que me faltan, por lo que me ha generado los csv que he implementado al trabajo:
+![img_29.png](img_29.png)
+![img_31.png](img_31.png)
 
